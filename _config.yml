@@ -6,7 +6,7 @@ description: "Personal site of Meghana- projects, coursework notes and a blog."
 url: "https://the-megg.github.io"   # replace YOUR-USERNAME
 baseurl: ""
 github: the-megg
-linkedin: https://www.linkedin.com/in/meghana-manvitha-venna-b21200220/
+linkedin: meghana-manvitha-venna-b21200220/
 email: meghanamanvit@gmail.com         # use a dedicated address, or delete this line to hide it
 photo: /assets/img/Meghanas_photo.jpeg     # replace with your photo, e.g. /assets/img/me.jpg
 location: Tübingen, Germany         # city level only
