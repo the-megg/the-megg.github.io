@@ -1,0 +1,7 @@
+# Newest first. Keep to milestones that matter.
+- when: 2026
+  what: Starting a master's degree
+  detail: One line on the focus area.
+- when: 2022 to 2026
+  what: Bachelor's degree in Computer Science
+  detail: One line on thesis, projects or highlights.
