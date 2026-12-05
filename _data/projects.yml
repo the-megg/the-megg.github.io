@@ -1,6 +1,6 @@
 # Add a project = copy a block. Newest first.
 - name: Project name one
-  summary: "One or two sentences: what problem it solves and what you built."
+  summary: One or two sentences: what problem it solves and what you built.
   tech: [Python, PyTorch]
   github: https://github.com/YOUR-USERNAME/repo-one
   demo: ""
