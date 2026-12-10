@@ -1,7 +1,13 @@
-# Newest first. Keep to milestones that matter.
-- when: 2026
-  what: Starting a master's degree
-  detail: One line on the focus area.
-- when: 2022 to 2026
-  what: Bachelor's degree in Computer Science
-  detail: One line on thesis, projects or highlights.
+# Selected milestones, newest first.
+- when: Oct 2026 - present
+  what: M.Sc. in Machine Learning
+  detail: Eberhard Karls University of Tübingen, Tübingen, Germany.
+- when: Sep 2024 - Jun 2026
+  what: Associate Machine Learning Engineer
+  detail: Valeo R&D, Embedded Systems Division, Chennai, India.
+- when: 2023 - 2024
+  what: Teaching, mentoring, and student leadership
+  detail: Teaching Assistant for Problem Solving and Programming; GDSC lead; mentor in the Mentor-Mentee Program at IIIT Chennai.
+- when: Dec 2020 - May 2024
+  what: B.Tech in Computer Science and Engineering
+  detail: Indian Institute of Information Technology, Chennai, India.

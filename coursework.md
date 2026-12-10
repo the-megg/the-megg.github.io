@@ -6,14 +6,18 @@ permalink: /coursework/
 
 # Coursework
 
-What I studied, what I made, and what stuck.
+Selected coursework across computer science, machine learning, and biomedical signal processing.
 
 {% for c in site.data.courses %}
 <div class="entry">
   <h3>{{ c.name }}</h3>
-  <p class="tags">{{ c.term }}</p>
-  <p>{{ c.topics }}</p>
-  <p><strong>Built:</strong> {{ c.built }}</p>
-  <p><strong>Learned:</strong> {{ c.learned }}</p>
+  <ul class="course-list">
+  {% for course in c.courses %}
+    <li>{{ course }}</li>
+  {% endfor %}
+  </ul>
 </div>
 {% endfor %}
+{% unless site.data.courses.size > 0 %}
+<p class="empty-state">Coursework highlights will be added here.</p>
+{% endunless %}

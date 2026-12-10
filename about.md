@@ -6,14 +6,17 @@ permalink: /about/
 
 # About
 
-Two or three sentences on who you are and what you are interested in. Write it the way you would explain it to a curious classmate.
+I’m a machine learning engineer and researcher pursuing an M.Sc. in Machine Learning at the University of Tübingen. My experience spans biomedical AI—from speech-based Alzheimer’s detection and ovarian tumor segmentation to production computer vision for embedded automotive systems.
 
-## Where I'm heading
+## Research interests
 
-What you intend to do next: the kind of problems you want to work on, the roles or research you are aiming for, and what you want to learn along the way.
+- **Medical AI and biomedical signal processing:** neurological disorder diagnosis, medical imaging, cancer detection, and biosignal analysis.
+- **Multimodal AI:** connecting speech, vision, and text.
+- **Edge AI and autonomous systems:** real-time computer vision, sensor fusion, and hardware-efficient deep learning.
 
-## What I've done so far
+## Background
 
+{% if site.data.timeline.size > 0 %}
 <ol class="timeline">
 {% for item in site.data.timeline %}
   <li>
@@ -23,3 +26,6 @@ What you intend to do next: the kind of problems you want to work on, the roles 
   </li>
 {% endfor %}
 </ol>
+{% else %}
+<p class="empty-state">Education and experience milestones will be added here.</p>
+{% endif %}
