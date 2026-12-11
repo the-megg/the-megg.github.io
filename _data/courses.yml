@@ -1,6 +1,20 @@
-# One block per course. Keep "learned" specific: one idea that stuck.
-- name: Course name
-  term: Winter 2026
-  topics: What the course covered in one line.
-  built: One concrete thing you built, proved or implemented.
-  learned: The one idea that stuck, in plain words.
+# Selected coursework from the CV.
+- name: Computer science fundamentals
+  courses:
+    - Problem Solving and Programming
+    - Data Structures and Algorithms
+    - Object-Oriented Programming
+    - Design and Analysis of Algorithms
+    - Computer Organization and Architecture
+    - Operating Systems
+- name: Data science and machine learning
+  courses:
+    - Introduction to Data Science for Engineers
+    - Deep Learning
+    - Pattern Recognition
+    - Digital Image Processing
+- name: Biomedical engineering and signal processing
+  courses:
+    - Medical Image Analysis
+    - Biosignal Processing and Analysis
+    - Biometrics

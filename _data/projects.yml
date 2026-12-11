@@ -1,12 +1,27 @@
-# Add a project = copy a block. Newest first.
-- name: Project name one
-  summary: "One or two sentences: what problem it solves and what you built."
-  tech: [Python, PyTorch]
-  github: https://github.com/YOUR-USERNAME/repo-one
+# Selected work and research, based on the CV.
+- name: Long-range computer vision for motorcycle safety
+  context: Valeo R&D - Sep 2024 to Jun 2026
+  summary: "Led deployment of a multi-task perception model on Honda's Africa Twin. Optimized and quantized it for Texas Instruments Jacinto MMA hardware, achieving stable 20 FPS for pedestrian detection and braking warnings; also built an evaluation platform used across 8+ teams and demonstrated at EICMA 2025."
+  tech: [Computer vision, Python, C++, Quantization, Texas Instruments Jacinto]
+  github: ""
   demo: ""
-- name: Project name two
-  summary: "One or two sentences: what problem it solves and what you built."
-
-  tech: [Python]
-  github: https://github.com/YOUR-USERNAME/repo-two
+- name: Embedded perception for automated parking
+  context: Valeo R&D - Nov 2023 to Aug 2024
+  summary: "Deployed perception algorithms for automated parking on Qualcomm Snapdragon Ride. Profiling and quantization work supported edge deployment, and an automation pipeline reduced model deployment time from 3 days to 0.5 days."
+  tech: [Python, Qualcomm Snapdragon Ride, PTQ/QAT, Chrome tracing]
+  github: ""
   demo: ""
+- name: Alzheimer’s detection from spontaneous speech
+  context: THRIVE Lab, IIIT Chennai - Jan to Aug 2023
+  summary: "Developed a non-invasive detection framework using the ADReSSo Challenge dataset. Extracted MFCC, GFCC, BFCC, and log-Mel features and achieved 73% classification accuracy with EfficientNet-B0."
+  tech: [Python, Acoustic analysis, EfficientNet-B0]
+  github: ""
+  demo: ""
+  publication: https://doi.org/10.1007/978-981-97-3090-2_12
+- name: Ovarian tumor segmentation with MedSAM
+  context: THRIVE Lab, IIIT Chennai - Mar to Dec 2025
+  summary: "Adapted MedSAM with attention-based adapter modules for ovarian tumor segmentation in ultrasound images, achieving a 70% Dice score on the MMOTU dataset. The work was published in Current Directions in Biomedical Engineering."
+  tech: [Python, PyTorch, MedSAM, Medical imaging]
+  github: ""
+  demo: ""
+  publication: https://doi.org/10.1515/cdbme-2025-0140
