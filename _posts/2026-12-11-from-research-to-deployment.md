@@ -1,7 +1,6 @@
 ---
 layout: post
 title: From Research to Real-World Machine Learning
-date: 2026-12-11
 ---
 
 My work in machine learning has taken me from research experiments to models running on embedded hardware. The problems have been different, but each has involved adapting machine learning to the data and constraints of a particular setting.
